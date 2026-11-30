@@ -1,20 +1,14 @@
 {
   "source": "https://rest.cosmos.directory/cosmoshub",
-  "scrapedAt": "2026-11-29T14:19:14.533Z",
+  "scrapedAt": "2026-11-30T17:00:20.459Z",
   "chartId": "unbonding_chart",
   "title": "Cosmoshub unbondings map",
   "data": [
     {
-      "date": "2026-11-29",
-      "timestamp": 1795910400000,
-      "value": 142355,
-      "amount": 142355
-    },
-    {
       "date": "2026-11-30",
       "timestamp": 1795996800000,
-      "value": 331976,
-      "amount": 331976
+      "value": 98015,
+      "amount": 98015
     },
     {
       "date": "2026-12-01",
@@ -37,14 +31,14 @@
     {
       "date": "2026-12-04",
       "timestamp": 1796342400000,
-      "value": 89662,
-      "amount": 89662
+      "value": 89661,
+      "amount": 89661
     },
     {
       "date": "2026-12-05",
       "timestamp": 1796428800000,
-      "value": 165782,
-      "amount": 165782
+      "value": 165780,
+      "amount": 165780
     },
     {
       "date": "2026-12-06",
@@ -67,20 +61,20 @@
     {
       "date": "2026-12-09",
       "timestamp": 1796774400000,
-      "value": 745710,
-      "amount": 745710
+      "value": 745683,
+      "amount": 745683
     },
     {
       "date": "2026-12-10",
       "timestamp": 1796860800000,
-      "value": 136470,
-      "amount": 136470
+      "value": 136448,
+      "amount": 136448
     },
     {
       "date": "2026-12-11",
       "timestamp": 1796947200000,
-      "value": 217437,
-      "amount": 217437
+      "value": 217436,
+      "amount": 217436
     },
     {
       "date": "2026-12-12",
@@ -103,8 +97,8 @@
     {
       "date": "2026-12-15",
       "timestamp": 1797292800000,
-      "value": 361758,
-      "amount": 361758
+      "value": 361757,
+      "amount": 361757
     },
     {
       "date": "2026-12-16",
@@ -121,8 +115,8 @@
     {
       "date": "2026-12-18",
       "timestamp": 1797552000000,
-      "value": 179390,
-      "amount": 179390
+      "value": 178748,
+      "amount": 178748
     },
     {
       "date": "2026-12-19",
@@ -133,15 +127,21 @@
     {
       "date": "2026-12-20",
       "timestamp": 1797724800000,
-      "value": 135139,
-      "amount": 135139
+      "value": 164469,
+      "amount": 164469
+    },
+    {
+      "date": "2026-12-21",
+      "timestamp": 1797811200000,
+      "value": 204627,
+      "amount": 204627
     }
   ],
   "rawData": {
     "summary": {
       "validatorCount": 653,
-      "totalUnbondingEntries": 16124,
-      "totalUnbondingAtom": 6968583.03,
+      "totalUnbondingEntries": 14086,
+      "totalUnbondingAtom": 6825527.44,
       "errors": [],
       "windowDays": 45
     }
