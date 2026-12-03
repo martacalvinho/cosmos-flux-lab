@@ -1,148 +1,153 @@
 {
   "source": "https://rest.cosmos.directory/cosmoshub",
-  "scrapedAt": "2026-12-01T23:57:04.157Z",
+  "scrapedAt": "2026-12-03T05:07:29.547Z",
   "chartId": "unbonding_chart",
   "title": "Cosmoshub unbondings map",
   "data": [
     {
-      "date": "2026-12-01",
-      "timestamp": 1796083200000,
-      "value": 3,
-      "amount": 3
-    },
-    {
-      "date": "2026-12-02",
-      "timestamp": 1796169600000,
-      "value": 319466,
-      "amount": 319466
-    },
-    {
       "date": "2026-12-03",
       "timestamp": 1796256000000,
-      "value": 253906,
-      "amount": 253906
+      "value": 190805,
+      "amount": 190805
     },
     {
       "date": "2026-12-04",
       "timestamp": 1796342400000,
-      "value": 89661,
-      "amount": 89661
+      "value": 63822,
+      "amount": 63822
     },
     {
       "date": "2026-12-05",
       "timestamp": 1796428800000,
-      "value": 165780,
-      "amount": 165780
+      "value": 126406,
+      "amount": 126406
     },
     {
       "date": "2026-12-06",
       "timestamp": 1796515200000,
-      "value": 536904,
-      "amount": 536904
+      "value": 431970,
+      "amount": 431970
     },
     {
       "date": "2026-12-07",
       "timestamp": 1796601600000,
-      "value": 169314,
-      "amount": 169314
+      "value": 127058,
+      "amount": 127058
     },
     {
       "date": "2026-12-08",
       "timestamp": 1796688000000,
-      "value": 1310850,
-      "amount": 1310850
+      "value": 1250462,
+      "amount": 1250462
     },
     {
       "date": "2026-12-09",
       "timestamp": 1796774400000,
-      "value": 745683,
-      "amount": 745683
+      "value": 641310,
+      "amount": 641310
     },
     {
       "date": "2026-12-10",
       "timestamp": 1796860800000,
-      "value": 136448,
-      "amount": 136448
+      "value": 103407,
+      "amount": 103407
     },
     {
       "date": "2026-12-11",
       "timestamp": 1796947200000,
-      "value": 217436,
-      "amount": 217436
+      "value": 93734,
+      "amount": 93734
     },
     {
       "date": "2026-12-12",
       "timestamp": 1797033600000,
-      "value": 283304,
-      "amount": 283304
+      "value": 213287,
+      "amount": 213287
     },
     {
       "date": "2026-12-13",
       "timestamp": 1797120000000,
-      "value": 208350,
-      "amount": 208350
+      "value": 149463,
+      "amount": 149463
     },
     {
       "date": "2026-12-14",
       "timestamp": 1797206400000,
-      "value": 648784,
-      "amount": 648784
+      "value": 545242,
+      "amount": 545242
     },
     {
       "date": "2026-12-15",
       "timestamp": 1797292800000,
-      "value": 361757,
-      "amount": 361757
+      "value": 298434,
+      "amount": 298434
     },
     {
       "date": "2026-12-16",
       "timestamp": 1797379200000,
-      "value": 140010,
-      "amount": 140010
+      "value": 103485,
+      "amount": 103485
     },
     {
       "date": "2026-12-17",
       "timestamp": 1797465600000,
-      "value": 164212,
-      "amount": 164212
+      "value": 99753,
+      "amount": 99753
     },
     {
       "date": "2026-12-18",
       "timestamp": 1797552000000,
-      "value": 178748,
-      "amount": 178748
+      "value": 106774,
+      "amount": 106774
     },
     {
       "date": "2026-12-19",
       "timestamp": 1797638400000,
-      "value": 97821,
-      "amount": 97821
+      "value": 66597,
+      "amount": 66597
     },
     {
       "date": "2026-12-20",
       "timestamp": 1797724800000,
-      "value": 164469,
-      "amount": 164469
+      "value": 149524,
+      "amount": 149524
     },
     {
       "date": "2026-12-21",
       "timestamp": 1797811200000,
-      "value": 286541,
-      "amount": 286541
+      "value": 219040,
+      "amount": 219040
     },
     {
       "date": "2026-12-22",
       "timestamp": 1797897600000,
-      "value": 226163,
-      "amount": 226163
+      "value": 183537,
+      "amount": 183537
+    },
+    {
+      "date": "2026-12-23",
+      "timestamp": 1797984000000,
+      "value": 351330,
+      "amount": 351330
+    },
+    {
+      "date": "2026-12-24",
+      "timestamp": 1798070400000,
+      "value": 62930,
+      "amount": 62930
     }
   ],
   "rawData": {
     "summary": {
-      "validatorCount": 653,
-      "totalUnbondingEntries": 6732,
-      "totalUnbondingAtom": 6705609.5,
-      "errors": [],
+      "validatorCount": 654,
+      "totalUnbondingEntries": 4858,
+      "totalUnbondingAtom": 5578371.6,
+      "errors": [
+        "cosmosvaloper10sjr8xv2yr83agmzw7acf6xxqrw8e3q6wvh5ne: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper10sjr8xv2yr83agmzw7acf6xxqrw8e3q6wvh5ne/unbonding_delegations: cosmos.directory: Mintscan request failed (429 Too Many Requests) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper10sjr8xv2yr83agmzw7acf6xxqrw8e3q6wvh5ne/unbonding_delegations: ",
+        "cosmosvaloper13ql36flc4cdjhx08hke5vpr4dyv03aafnmvtnc: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper13ql36flc4cdjhx08hke5vpr4dyv03aafnmvtnc/unbonding_delegations: cosmos.directory: Mintscan request failed (429 Too Many Requests) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper13ql36flc4cdjhx08hke5vpr4dyv03aafnmvtnc/unbonding_delegations: ",
+        "cosmosvaloper1esh5lm53ew3cpscy3nmm20xfvm8dlygadrpkmp: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1esh5lm53ew3cpscy3nmm20xfvm8dlygadrpkmp/unbonding_delegations: cosmos.directory: Mintscan request failed (429 Too Many Requests) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1esh5lm53ew3cpscy3nmm20xfvm8dlygadrpkmp/unbonding_delegations: ",
+        "cosmosvaloper1u5lcptf9kpw6psqg5xyr80t5d9l70lvcyg555w: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1u5lcptf9kpw6psqg5xyr80t5d9l70lvcyg555w/unbonding_delegations: cosmos.directory: Mintscan request failed (429 Too Many Requests) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1u5lcptf9kpw6psqg5xyr80t5d9l70lvcyg555w/unbonding_delegations: "
+      ],
       "windowDays": 45
     }
   }
