@@ -1,6 +1,6 @@
 {
   "source": "https://rest.cosmos.directory/cosmoshub",
-  "scrapedAt": "2026-12-05T14:27:04.081Z",
+  "scrapedAt": "2026-12-06T14:29:16.603Z",
   "chartId": "pool_chart",
   "title": "Cosmoshub staking dynamics",
   "data": [
@@ -64046,12 +64046,19 @@
       "bonded": 347528616,
       "notBonded": 14431024,
       "value": 347528616
+    },
+    {
+      "date": "2026-12-06",
+      "timestamp": 1796567356603,
+      "bonded": 347896901,
+      "notBonded": 14431761,
+      "value": 347896901
     }
   ],
   "rawData": {
     "pool": {
-      "not_bonded_tokens": "14431023929971",
-      "bonded_tokens": "347528616206853"
+      "not_bonded_tokens": "14431761238702",
+      "bonded_tokens": "347896900595323"
     }
   }
 }
