@@ -1,6 +1,6 @@
 {
   "source": "https://rest.cosmos.directory/cosmoshub",
-  "scrapedAt": "2026-12-06T14:29:16.603Z",
+  "scrapedAt": "2026-12-07T17:06:44.688Z",
   "chartId": "apr_chart",
   "title": "Cosmoshub APR chart",
   "data": [
@@ -96103,13 +96103,18 @@
       "date": "2026-12-06",
       "timestamp": 1796567356603,
       "value": 15.69
+    },
+    {
+      "date": "2026-12-07",
+      "timestamp": 1796663204688,
+      "value": 15.7
     }
   ],
   "rawData": {
     "pool": {
       "pool": {
-        "not_bonded_tokens": "14431761238702",
-        "bonded_tokens": "347896900595323"
+        "not_bonded_tokens": "14639055883617",
+        "bonded_tokens": "347929773330101"
       }
     },
     "mintParams": {
@@ -96126,12 +96131,12 @@
       "inflation": "0.100000000000000000"
     },
     "annualResp": {
-      "annual_provisions": "54594807135717.200000000000000000"
+      "annual_provisions": "54616159631737.500000000000000000"
     },
     "supplyResp": {
       "amount": {
         "denom": "uatom",
-        "amount": "545948083878916"
+        "amount": "546161608844017"
       }
     }
   }
