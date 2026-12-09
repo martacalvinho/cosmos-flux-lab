@@ -1,6 +1,6 @@
 {
   "source": "https://rest.cosmos.directory/cosmoshub",
-  "scrapedAt": "2026-12-08T16:48:40.877Z",
+  "scrapedAt": "2026-12-09T19:01:45.204Z",
   "chartId": "emission_chart",
   "title": "Cosmoshub emission chart",
   "data": [
@@ -3788,11 +3788,16 @@
       "date": "2026-12-08",
       "timestamp": 1796748520877,
       "value": 12.531
+    },
+    {
+      "date": "2026-12-09",
+      "timestamp": 1796842905204,
+      "value": 12.5358
     }
   ],
   "rawData": {
     "annualProvisions": {
-      "annual_provisions": "54635145753500.000000000000000000"
+      "annual_provisions": "54656106611163.300000000000000000"
     },
     "mintParams": {
       "params": {
