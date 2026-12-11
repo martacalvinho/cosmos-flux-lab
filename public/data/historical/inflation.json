@@ -1,6 +1,6 @@
 {
   "source": "https://rest.cosmos.directory/cosmoshub",
-  "scrapedAt": "2026-12-10T20:57:31.235Z",
+  "scrapedAt": "2026-12-11T22:02:17.486Z",
   "chartId": "inflation_chart",
   "title": "Cosmoshub inflation",
   "data": [
@@ -2761,6 +2761,13 @@
       "value": 10,
       "floor": 7.000000000000001,
       "ceiling": 10
+    },
+    {
+      "date": "2026-12-11",
+      "timestamp": 1797026537486,
+      "value": 10,
+      "floor": 7.000000000000001,
+      "ceiling": 10
     }
   ],
   "rawData": {
@@ -2770,7 +2777,7 @@
       "inflation_max": "0.100000000000000000",
       "inflation_min": "0.070000000000000000",
       "goal_bonded": "0.670000000000000000",
-      "blocks_per_year": "4360000"
+      "blocks_per_year": "5600000"
     }
   }
 }
