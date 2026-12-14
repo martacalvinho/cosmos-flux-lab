@@ -1,20 +1,14 @@
 {
   "source": "https://rest.cosmos.directory/cosmoshub",
-  "scrapedAt": "2026-12-13T19:59:40.883Z",
+  "scrapedAt": "2026-12-14T22:47:03.553Z",
   "chartId": "unbonding_chart",
   "title": "Cosmoshub unbondings map",
   "data": [
     {
-      "date": "2026-12-13",
-      "timestamp": 1797120000000,
-      "value": 71364,
-      "amount": 71364
-    },
-    {
       "date": "2026-12-14",
       "timestamp": 1797206400000,
-      "value": 648784,
-      "amount": 648784
+      "value": 4131,
+      "amount": 4131
     },
     {
       "date": "2026-12-15",
@@ -25,8 +19,8 @@
     {
       "date": "2026-12-16",
       "timestamp": 1797379200000,
-      "value": 140010,
-      "amount": 140010
+      "value": 139953,
+      "amount": 139953
     },
     {
       "date": "2026-12-17",
@@ -43,8 +37,8 @@
     {
       "date": "2026-12-19",
       "timestamp": 1797638400000,
-      "value": 97371,
-      "amount": 97371
+      "value": 96553,
+      "amount": 96553
     },
     {
       "date": "2026-12-20",
@@ -55,14 +49,14 @@
     {
       "date": "2026-12-21",
       "timestamp": 1797811200000,
-      "value": 286524,
-      "amount": 286524
+      "value": 286118,
+      "amount": 286118
     },
     {
       "date": "2026-12-22",
       "timestamp": 1797897600000,
-      "value": 223842,
-      "amount": 223842
+      "value": 223742,
+      "amount": 223742
     },
     {
       "date": "2026-12-23",
@@ -103,20 +97,20 @@
     {
       "date": "2026-12-29",
       "timestamp": 1798502400000,
-      "value": 415857,
-      "amount": 415857
+      "value": 414862,
+      "amount": 414862
     },
     {
       "date": "2026-12-30",
       "timestamp": 1798588800000,
-      "value": 795721,
-      "amount": 795721
+      "value": 795759,
+      "amount": 795759
     },
     {
       "date": "2026-12-31",
       "timestamp": 1798675200000,
-      "value": 185872,
-      "amount": 185872
+      "value": 185814,
+      "amount": 185814
     },
     {
       "date": "2027-01-01",
@@ -133,22 +127,22 @@
     {
       "date": "2027-01-03",
       "timestamp": 1798934400000,
-      "value": 201940,
-      "amount": 201940
+      "value": 414564,
+      "amount": 414564
+    },
+    {
+      "date": "2027-01-04",
+      "timestamp": 1799020800000,
+      "value": 144079,
+      "amount": 144079
     }
   ],
   "rawData": {
     "summary": {
       "validatorCount": 657,
-      "totalUnbondingEntries": 4280,
-      "totalUnbondingAtom": 7728287.12,
-      "errors": [
-        "cosmosvaloper1rfg7q868r8x04y4pnacdcs8hpec6sqrkfs7q6c: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1rfg7q868r8x04y4pnacdcs8hpec6sqrkfs7q6c/unbonding_delegations: cosmos.directory: Mintscan request failed (429 Too Many Requests) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1rfg7q868r8x04y4pnacdcs8hpec6sqrkfs7q6c/unbonding_delegations: ",
-        "cosmosvaloper1rwh0cxa72d3yle3r4l8gd7vyphrmjy2kpe4x72: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1rwh0cxa72d3yle3r4l8gd7vyphrmjy2kpe4x72/unbonding_delegations: cosmos.directory: Mintscan request failed (429 Too Many Requests) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1rwh0cxa72d3yle3r4l8gd7vyphrmjy2kpe4x72/unbonding_delegations: ",
-        "cosmosvaloper1s5kufhghcyqkpp0ps0w9kn3lmn9wp8g5lkk07e: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1s5kufhghcyqkpp0ps0w9kn3lmn9wp8g5lkk07e/unbonding_delegations: cosmos.directory: Mintscan request failed (429 Too Many Requests) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1s5kufhghcyqkpp0ps0w9kn3lmn9wp8g5lkk07e/unbonding_delegations: ",
-        "cosmosvaloper1skhguug7ffln3wekpmjmnnneu8wqfg3yk2uchv: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1skhguug7ffln3wekpmjmnnneu8wqfg3yk2uchv/unbonding_delegations: cosmos.directory: Mintscan request failed (429 Too Many Requests) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1skhguug7ffln3wekpmjmnnneu8wqfg3yk2uchv/unbonding_delegations: ",
-        "cosmosvaloper1k9aw4y6ff0tncmmuxp86dk0fxy5s57a3f8frky: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1k9aw4y6ff0tncmmuxp86dk0fxy5s57a3f8frky/unbonding_delegations: cosmos.directory: Mintscan request failed (429 Too Many Requests) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1k9aw4y6ff0tncmmuxp86dk0fxy5s57a3f8frky/unbonding_delegations: "
-      ],
+      "totalUnbondingEntries": 4225,
+      "totalUnbondingAtom": 7366578.57,
+      "errors": [],
       "windowDays": 45
     }
   }
