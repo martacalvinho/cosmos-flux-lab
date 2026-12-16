@@ -1,6 +1,6 @@
 {
   "source": "https://rest.cosmos.directory/cosmoshub",
-  "scrapedAt": "2026-12-16T01:17:11.967Z",
+  "scrapedAt": "2026-12-16T16:01:51.995Z",
   "chartId": "inflation_chart",
   "title": "Cosmoshub inflation",
   "data": [
@@ -2792,7 +2792,7 @@
     },
     {
       "date": "2026-12-16",
-      "timestamp": 1797383831967,
+      "timestamp": 1797436911995,
       "value": 10,
       "floor": 7.000000000000001,
       "ceiling": 10
