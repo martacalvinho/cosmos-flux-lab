@@ -1,20 +1,14 @@
 {
   "source": "https://rest.cosmos.directory/cosmoshub",
-  "scrapedAt": "2026-12-19T10:50:16.675Z",
+  "scrapedAt": "2026-12-20T10:54:01.676Z",
   "chartId": "unbonding_chart",
   "title": "Cosmoshub unbondings map",
   "data": [
     {
-      "date": "2026-12-19",
-      "timestamp": 1797638400000,
-      "value": 84474,
-      "amount": 84474
-    },
-    {
       "date": "2026-12-20",
       "timestamp": 1797724800000,
-      "value": 162366,
-      "amount": 162366
+      "value": 45378,
+      "amount": 45378
     },
     {
       "date": "2026-12-21",
@@ -31,8 +25,8 @@
     {
       "date": "2026-12-23",
       "timestamp": 1797984000000,
-      "value": 435811,
-      "amount": 435811
+      "value": 435705,
+      "amount": 435705
     },
     {
       "date": "2026-12-24",
@@ -79,8 +73,8 @@
     {
       "date": "2026-12-31",
       "timestamp": 1798675200000,
-      "value": 185814,
-      "amount": 185814
+      "value": 184193,
+      "amount": 184193
     },
     {
       "date": "2027-01-01",
@@ -133,15 +127,21 @@
     {
       "date": "2027-01-09",
       "timestamp": 1799452800000,
-      "value": 79316,
-      "amount": 79316
+      "value": 308425,
+      "amount": 308425
+    },
+    {
+      "date": "2027-01-10",
+      "timestamp": 1799539200000,
+      "value": 29490,
+      "amount": 29490
     }
   ],
   "rawData": {
     "summary": {
       "validatorCount": 658,
-      "totalUnbondingEntries": 4563,
-      "totalUnbondingAtom": 9259698.76,
+      "totalUnbondingEntries": 4629,
+      "totalUnbondingAtom": 9315110.32,
       "errors": [],
       "windowDays": 45
     }
