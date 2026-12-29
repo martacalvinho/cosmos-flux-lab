@@ -1,148 +1,200 @@
 {
   "source": "https://rest.cosmos.directory/cosmoshub",
-  "scrapedAt": "2026-12-28T14:25:44.669Z",
+  "scrapedAt": "2026-12-29T13:37:16.497Z",
   "chartId": "unbonding_chart",
   "title": "Cosmoshub unbondings map",
   "data": [
     {
-      "date": "2026-12-28",
-      "timestamp": 1798416000000,
-      "value": 342516,
-      "amount": 342516
-    },
-    {
       "date": "2026-12-29",
       "timestamp": 1798502400000,
-      "value": 414862,
-      "amount": 414862
+      "value": 36417,
+      "amount": 36417
     },
     {
       "date": "2026-12-30",
       "timestamp": 1798588800000,
-      "value": 795759,
-      "amount": 795759
+      "value": 787340,
+      "amount": 787340
     },
     {
       "date": "2026-12-31",
       "timestamp": 1798675200000,
-      "value": 184193,
-      "amount": 184193
+      "value": 179895,
+      "amount": 179895
     },
     {
       "date": "2027-01-01",
       "timestamp": 1798761600000,
-      "value": 213933,
-      "amount": 213933
+      "value": 209109,
+      "amount": 209109
     },
     {
       "date": "2027-01-02",
       "timestamp": 1798848000000,
-      "value": 66101,
-      "amount": 66101
+      "value": 63730,
+      "amount": 63730
     },
     {
       "date": "2027-01-03",
       "timestamp": 1798934400000,
-      "value": 411535,
-      "amount": 411535
+      "value": 400694,
+      "amount": 400694
     },
     {
       "date": "2027-01-04",
       "timestamp": 1799020800000,
-      "value": 307896,
-      "amount": 307896
+      "value": 302008,
+      "amount": 302008
     },
     {
       "date": "2027-01-05",
       "timestamp": 1799107200000,
-      "value": 263741,
-      "amount": 263741
+      "value": 253612,
+      "amount": 253612
     },
     {
       "date": "2027-01-06",
       "timestamp": 1799193600000,
-      "value": 469218,
-      "amount": 469218
+      "value": 468087,
+      "amount": 468087
     },
     {
       "date": "2027-01-07",
       "timestamp": 1799280000000,
-      "value": 1525160,
-      "amount": 1525160
+      "value": 1162953,
+      "amount": 1162953
     },
     {
       "date": "2027-01-08",
       "timestamp": 1799366400000,
-      "value": 266303,
-      "amount": 266303
+      "value": 260396,
+      "amount": 260396
     },
     {
       "date": "2027-01-09",
       "timestamp": 1799452800000,
-      "value": 308386,
-      "amount": 308386
+      "value": 306808,
+      "amount": 306808
     },
     {
       "date": "2027-01-10",
       "timestamp": 1799539200000,
-      "value": 83605,
-      "amount": 83605
+      "value": 81395,
+      "amount": 81395
     },
     {
       "date": "2027-01-11",
       "timestamp": 1799625600000,
-      "value": 739942,
-      "amount": 739942
+      "value": 735845,
+      "amount": 735845
     },
     {
       "date": "2027-01-12",
       "timestamp": 1799712000000,
-      "value": 814344,
-      "amount": 814344
+      "value": 800593,
+      "amount": 800593
     },
     {
       "date": "2027-01-13",
       "timestamp": 1799798400000,
-      "value": 450790,
-      "amount": 450790
+      "value": 133353,
+      "amount": 133353
     },
     {
       "date": "2027-01-14",
       "timestamp": 1799884800000,
-      "value": 569606,
-      "amount": 569606
+      "value": 553665,
+      "amount": 553665
     },
     {
       "date": "2027-01-15",
       "timestamp": 1799971200000,
-      "value": 697511,
-      "amount": 697511
+      "value": 671462,
+      "amount": 671462
     },
     {
       "date": "2027-01-16",
       "timestamp": 1800057600000,
-      "value": 74539,
-      "amount": 74539
+      "value": 69353,
+      "amount": 69353
     },
     {
       "date": "2027-01-17",
       "timestamp": 1800144000000,
-      "value": 79483,
-      "amount": 79483
+      "value": 75725,
+      "amount": 75725
     },
     {
       "date": "2027-01-18",
       "timestamp": 1800230400000,
-      "value": 281650,
-      "amount": 281650
+      "value": 379407,
+      "amount": 379407
+    },
+    {
+      "date": "2027-01-19",
+      "timestamp": 1800316800000,
+      "value": 74977,
+      "amount": 74977
     }
   ],
   "rawData": {
     "summary": {
       "validatorCount": 658,
-      "totalUnbondingEntries": 4491,
-      "totalUnbondingAtom": 9361072.14,
-      "errors": [],
+      "totalUnbondingEntries": 4027,
+      "totalUnbondingAtom": 8006820.34,
+      "errors": [
+        "cosmosvaloper1q6d3d089hg59x6gcx92uumx70s5y5wadklue8s: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1q6d3d089hg59x6gcx92uumx70s5y5wadklue8s/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1q6d3d089hg59x6gcx92uumx70s5y5wadklue8s/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1pgsjyvkg3y2m7qas534zzdhsqsxqyph2jh3uck: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1pgsjyvkg3y2m7qas534zzdhsqsxqyph2jh3uck/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1pgsjyvkg3y2m7qas534zzdhsqsxqyph2jh3uck/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1zp6kg7qlmztyw2km2af4z5ruz5vn04cp9npe79: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1zp6kg7qlmztyw2km2af4z5ruz5vn04cp9npe79/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1zp6kg7qlmztyw2km2af4z5ruz5vn04cp9npe79/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1zqgheeawp7cmqk27dgyctd80rd8ryhqs6la9wc: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1zqgheeawp7cmqk27dgyctd80rd8ryhqs6la9wc/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1zqgheeawp7cmqk27dgyctd80rd8ryhqs6la9wc/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1qa6x6sl9lsw9neceqccndwnnnm50ldq800x4dq: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1qa6x6sl9lsw9neceqccndwnnnm50ldq800x4dq/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1qa6x6sl9lsw9neceqccndwnnnm50ldq800x4dq/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1y0us8xvsvfvqkk9c6nt5cfyu5au5tww2ztve7q: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1y0us8xvsvfvqkk9c6nt5cfyu5au5tww2ztve7q/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1y0us8xvsvfvqkk9c6nt5cfyu5au5tww2ztve7q/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper19f0w9svr905fhefusyx4z8sf83j6et0g9l5yhl: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper19f0w9svr905fhefusyx4z8sf83j6et0g9l5yhl/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper19f0w9svr905fhefusyx4z8sf83j6et0g9l5yhl/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1xqtqptyvjksqx8pvvm6r0uamuddxvrkh4ge2gf: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1xqtqptyvjksqx8pvvm6r0uamuddxvrkh4ge2gf/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1xqtqptyvjksqx8pvvm6r0uamuddxvrkh4ge2gf/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1xnrth5rku3z3msm9prxe3l0p2yec3d9mzxz9ka: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1xnrth5rku3z3msm9prxe3l0p2yec3d9mzxz9ka/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1xnrth5rku3z3msm9prxe3l0p2yec3d9mzxz9ka/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1xayskwkmjkpyudchkt2fmczwegupqst3pcty6f: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1xayskwkmjkpyudchkt2fmczwegupqst3pcty6f/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1xayskwkmjkpyudchkt2fmczwegupqst3pcty6f/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1gthj23tp74rcfr4rhjrspvgy4vt4zxfew5jlxe: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1gthj23tp74rcfr4rhjrspvgy4vt4zxfew5jlxe/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1gthj23tp74rcfr4rhjrspvgy4vt4zxfew5jlxe/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1fqzqejwkk898fcslw4z4eeqjzesynvrdfr5hte: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1fqzqejwkk898fcslw4z4eeqjzesynvrdfr5hte/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1fqzqejwkk898fcslw4z4eeqjzesynvrdfr5hte/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1fs0vl7jem78pmhladkludtkun3cgkrwkt8czur: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1fs0vl7jem78pmhladkludtkun3cgkrwkt8czur/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1fs0vl7jem78pmhladkludtkun3cgkrwkt8czur/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1fsg635n5vgc7jazz9sx5725wnc3xqgr7awxaag: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1fsg635n5vgc7jazz9sx5725wnc3xqgr7awxaag/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1fsg635n5vgc7jazz9sx5725wnc3xqgr7awxaag/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper122j3zmqdl6d2g64qmjuqzj65gfejsvjp07yljn: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper122j3zmqdl6d2g64qmjuqzj65gfejsvjp07yljn/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper122j3zmqdl6d2g64qmjuqzj65gfejsvjp07yljn/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper12w6tynmjzq4l8zdla3v4x0jt8lt4rcz5gk7zg2: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper12w6tynmjzq4l8zdla3v4x0jt8lt4rcz5gk7zg2/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper12w6tynmjzq4l8zdla3v4x0jt8lt4rcz5gk7zg2/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper12nj5l0zg2d876muf089lwvfzwmj6qw8hsu44y7: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper12nj5l0zg2d876muf089lwvfzwmj6qw8hsu44y7/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper12nj5l0zg2d876muf089lwvfzwmj6qw8hsu44y7/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper12knqu4ecmg0982plzs9m9f5jareh0cvegcw3wu: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper12knqu4ecmg0982plzs9m9f5jareh0cvegcw3wu/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper12knqu4ecmg0982plzs9m9f5jareh0cvegcw3wu/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1ta3zed9p4q2ynnpgrw7m63wqd9e4xg2p2842gc: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1ta3zed9p4q2ynnpgrw7m63wqd9e4xg2p2842gc/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1ta3zed9p4q2ynnpgrw7m63wqd9e4xg2p2842gc/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1v69lzl909kje64k8vae24uytpxcnpxgullz2dx: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1v69lzl909kje64k8vae24uytpxcnpxgullz2dx/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1v69lzl909kje64k8vae24uytpxcnpxgullz2dx/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1vcplycfpud0dkppqtamhnf6theqe8x2urqr2jn: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1vcplycfpud0dkppqtamhnf6theqe8x2urqr2jn/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1vcplycfpud0dkppqtamhnf6theqe8x2urqr2jn/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1wa9zrywwzzwcvarngjq3rrhv6z9gzw4htq3sv3: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1wa9zrywwzzwcvarngjq3rrhv6z9gzw4htq3sv3/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1wa9zrywwzzwcvarngjq3rrhv6z9gzw4htq3sv3/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1wlagucxdxvsmvj6330864x8q3vxz4x02rmvmsu: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1wlagucxdxvsmvj6330864x8q3vxz4x02rmvmsu/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1wlagucxdxvsmvj6330864x8q3vxz4x02rmvmsu/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper10wljxpl03053h9690apmyeakly3ylhejrucvtm: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper10wljxpl03053h9690apmyeakly3ylhejrucvtm/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper10wljxpl03053h9690apmyeakly3ylhejrucvtm/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper103agss48504gkk3la5xcg5kxplaf6ttnuv234h: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper103agss48504gkk3la5xcg5kxplaf6ttnuv234h/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper103agss48504gkk3la5xcg5kxplaf6ttnuv234h/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1sgcfa5z7dmhekhf79m040natu37unyuek54tp7: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1sgcfa5z7dmhekhf79m040natu37unyuek54tp7/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1sgcfa5z7dmhekhf79m040natu37unyuek54tp7/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1jr546rywn2cnvdv9whrlqfkh48djx37slx4s6q: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1jr546rywn2cnvdv9whrlqfkh48djx37slx4s6q/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1jr546rywn2cnvdv9whrlqfkh48djx37slx4s6q/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1jgczjsz3tugudsutektmr9z9lmv8u6vy0l2de7: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1jgczjsz3tugudsutektmr9z9lmv8u6vy0l2de7/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1jgczjsz3tugudsutektmr9z9lmv8u6vy0l2de7/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1jftg6dzhsu7kvn9vyztsnegqfrrzlcgeklyvgu: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1jftg6dzhsu7kvn9vyztsnegqfrrzlcgeklyvgu/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1jftg6dzhsu7kvn9vyztsnegqfrrzlcgeklyvgu/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1nta8dt082qts2uldz2c2at6xmx8wpdwhld0mdh: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1nta8dt082qts2uldz2c2at6xmx8wpdwhld0mdh/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1nta8dt082qts2uldz2c2at6xmx8wpdwhld0mdh/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1nuhls0wyf8slhmuasha5pz0u89jrf9nnugq8ak: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1nuhls0wyf8slhmuasha5pz0u89jrf9nnugq8ak/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1nuhls0wyf8slhmuasha5pz0u89jrf9nnugq8ak/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper14ts0j42qkpr43a3tgxr7zz6l6zdf7hde8va8km: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper14ts0j42qkpr43a3tgxr7zz6l6zdf7hde8va8km/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper14ts0j42qkpr43a3tgxr7zz6l6zdf7hde8va8km/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper140kq2fts8ed9m73a6dch7sgdap6hnp2p95f92k: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper140kq2fts8ed9m73a6dch7sgdap6hnp2p95f92k/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper140kq2fts8ed9m73a6dch7sgdap6hnp2p95f92k/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1kn3wugetjuy4zetlq6wadchfhvu3x740ae6z6x: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1kn3wugetjuy4zetlq6wadchfhvu3x740ae6z6x/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1kn3wugetjuy4zetlq6wadchfhvu3x740ae6z6x/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1ke26kzj9qsvp8qy39dzrhf0rvhtd807c456kmu: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1ke26kzj9qsvp8qy39dzrhf0rvhtd807c456kmu/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1ke26kzj9qsvp8qy39dzrhf0rvhtd807c456kmu/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1heureewmhkhgud8ufucz5h4vl385fe04yqt7hc: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1heureewmhkhgud8ufucz5h4vl385fe04yqt7hc/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1heureewmhkhgud8ufucz5h4vl385fe04yqt7hc/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1c4k24jzduc365kywrsvf5ujz4ya6mwympnc4en: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1c4k24jzduc365kywrsvf5ujz4ya6mwympnc4en/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1c4k24jzduc365kywrsvf5ujz4ya6mwympnc4en/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1eez6ks7upkjf8w3eaz0vah7x3d8zkade0mwn3f: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1eez6ks7upkjf8w3eaz0vah7x3d8zkade0mwn3f/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1eez6ks7upkjf8w3eaz0vah7x3d8zkade0mwn3f/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1eup5t8pp8jq354heck53qtama7vss9l354kh6r: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1eup5t8pp8jq354heck53qtama7vss9l354kh6r/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1eup5t8pp8jq354heck53qtama7vss9l354kh6r/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper16mmmmaxprree97hcyy8d3pezt50xylyddfgcc7: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper16mmmmaxprree97hcyy8d3pezt50xylyddfgcc7/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper16mmmmaxprree97hcyy8d3pezt50xylyddfgcc7/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1mfc2f7c45u9ucs3l9uezm3hck89r678956wxlm: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1mfc2f7c45u9ucs3l9uezm3hck89r678956wxlm/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1mfc2f7c45u9ucs3l9uezm3hck89r678956wxlm/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1uxh465053nq3at4dn0jywgwq3s9sme3la3drx6: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1uxh465053nq3at4dn0jywgwq3s9sme3la3drx6/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1uxh465053nq3at4dn0jywgwq3s9sme3la3drx6/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1u3czw59ysyu94lgr2cmhm06vc9ttz64wqm2fru: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1u3czw59ysyu94lgr2cmhm06vc9ttz64wqm2fru/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1u3czw59ysyu94lgr2cmhm06vc9ttz64wqm2fru/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1adeutltcyma2zxdlls87e5cvnk0ze6rvhhfjsl: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1adeutltcyma2zxdlls87e5cvnk0ze6rvhhfjsl/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1adeutltcyma2zxdlls87e5cvnk0ze6rvhhfjsl/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1a3yjj7d3qnx4spgvjcwjq9cw9snrrrhu5h6jll: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1a3yjj7d3qnx4spgvjcwjq9cw9snrrrhu5h6jll/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1a3yjj7d3qnx4spgvjcwjq9cw9snrrrhu5h6jll/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1aj76wlhlf7rsru38crq9qn7ygyy00f9c7lxz49: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1aj76wlhlf7rsru38crq9qn7ygyy00f9c7lxz49/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1aj76wlhlf7rsru38crq9qn7ygyy00f9c7lxz49/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1am80fauk3gnzcr76ylg0yju4f0chen5xke6pwk: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1am80fauk3gnzcr76ylg0yju4f0chen5xke6pwk/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1am80fauk3gnzcr76ylg0yju4f0chen5xke6pwk/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1a4qlael79p76my9pml6thwhnnzsxyy4ajrvd9s: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1a4qlael79p76my9pml6thwhnnzsxyy4ajrvd9s/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1a4qlael79p76my9pml6thwhnnzsxyy4ajrvd9s/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper179luvthvww4t0cawrcsv3t7a8amr4n7gjxuhpx: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper179luvthvww4t0cawrcsv3t7a8amr4n7gjxuhpx/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper179luvthvww4t0cawrcsv3t7a8amr4n7gjxuhpx/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1lc4wdzlvryg7fk9fc39d3yceu56gv4ea4jet3z: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1lc4wdzlvryg7fk9fc39d3yceu56gv4ea4jet3z/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1lc4wdzlvryg7fk9fc39d3yceu56gv4ea4jet3z/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n",
+        "cosmosvaloper1l6udzyaz8xaxv4hpagwauacm95jlcec3xlht2u: All LCD providers failed for cosmos/staking/v1beta1/validators/cosmosvaloper1l6udzyaz8xaxv4hpagwauacm95jlcec3xlht2u/unbonding_delegations: cosmos.directory: Mintscan request failed (400 Bad Request) for /cosmoshub/cosmos/staking/v1beta1/validators/cosmosvaloper1l6udzyaz8xaxv4hpagwauacm95jlcec3xlht2u/unbonding_delegations: {\"code\":400,\"message\":\"pagination limit must be <= 100\"}\n"
+      ],
       "windowDays": 45
     }
   }
